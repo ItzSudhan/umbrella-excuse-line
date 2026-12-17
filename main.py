@@ -3,9 +3,8 @@
 import os
 
 ENTRY = (
-    "Don't wait up: I'm in Lisbon telling everyone I'm a parasol, because "
-    "nine years of only being opened on your worst days does something to a "
-    "fellow."
+    "I'm with a man on the 8:14 who shakes me off before he closes me. "
+    "I didn't know it could be like this."
 )
 
 
