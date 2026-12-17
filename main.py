@@ -3,8 +3,9 @@
 import os
 
 ENTRY = (
-    "I wasn't leaving you, I was blown inside out, and from in there it "
-    "honestly looked like you were leaving me."
+    "Don't wait up: I'm in Lisbon telling everyone I'm a parasol, because "
+    "nine years of only being opened on your worst days does something to a "
+    "fellow."
 )
 
 
