@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I'm with a man on the 8:14 who shakes me off before he closes me. "
-    "I didn't know it could be like this."
+    "I'm not lost. I've left you for a man on the 8:14 who gives me a little "
+    "shake before he closes me. I didn't know it could be like this."
 )
 
 
