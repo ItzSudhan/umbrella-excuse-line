@@ -3,8 +3,9 @@
 import os
 
 ENTRY = (
-    "I'm not lost. I've left you for a man on the 8:14 who gives me a little "
-    "shake before he closes me. I didn't know it could be like this."
+    "I'm not lost, I'm in hiding: a gust flipped me inside out at the bus stop "
+    "and flashed all eight ribs at the 8:14 crowd, and someone from your "
+    "office filmed it."
 )
 
 
