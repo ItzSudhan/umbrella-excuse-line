@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "I'm not lost, I'm in hiding: a gust flipped me inside out at the bus stop "
-    "and flashed all eight ribs at the 8:14 crowd, and someone from your "
-    "office filmed it."
+    "I'm not lost, I'm lying low: a gust blew me inside out at the bus stop, "
+    "flashed all eight of my ribs at the 8:14 queue, and Brenda from Accounts "
+    "got it on video."
 )
 
 
